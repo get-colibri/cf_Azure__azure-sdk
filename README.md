@@ -20,10 +20,8 @@ Service teams should schedule reviews of their client libraries with the Azure S
 
 ## Terminology
 
-- **SDK**: Software Development Kit. This refers to the entire Azure SDK for a single language, itself broken up into numerous Azure SDK _Client Libraries_ (as defined below).
-
+- **SDK**: Software Development Kit. This refers to the entire Azure SDK for a single language, itself broken up into numerous Azure SDK *Client Libraries* (as defined below).
 - **Client Library**. This refers to a library (and associated tools, documentation, and samples) that customers/developers use to ease working with an Azure service. There is often one client library per service and per programming language. Sometimes a single client library will contain the ability to connect to multiple services. Each client library is published separately to the appropriate language-specific package repository.  These releases are performed exclusively by the Azure SDK engineering systems team. Customers/Developers consume and use each client library separately as necessary to solve their use case.
-
 - **Package**. This refers to a client library after it has been packaged for distribution for customer-developers to consume. Examples are:
    - A NuGet package for a .NET client library
    - A Maven package for a Java library
@@ -31,12 +29,11 @@ Service teams should schedule reviews of their client libraries with the Azure S
    - A Python wheel for a Python library
    - A Go module for a Go library
    - A Crate for a Rust library
-
 # Contributing
 
 This project welcomes contributions and suggestions.  Most contributions require you to agree to a
 Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us
-the rights to use your contribution. For details, visit https://cla.microsoft.com.
+the rights to use your contribution. For details, visit [https://cla.microsoft.com](https://cla.microsoft.com).
 
 When you submit a pull request, a CLA-bot will automatically determine whether you need to provide
 a CLA and decorate the PR appropriately (e.g., label, comment). Simply follow the instructions
@@ -50,49 +47,86 @@ contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additio
 
 [Internal azure-sdk DevOps Wiki](https://aka.ms/azure-sdk-devops-wiki)
 
-[![Github.io linkchecker](https://img.shields.io/azure-devops/build/azure-sdk/internal/1620?label=github.io%20linkchecker)](https://dev.azure.com/azure-sdk/internal/_build/latest?definitionId=1620&branchName=master)
+![](https://img.shields.io/azure-devops/build/azure-sdk/internal/1620?label=github.io%20linkchecker)
 
 [General Design Guidelines]: https://azure.github.io/azure-sdk/general_introduction.html
+
 [Design Guidelines for Android]: https://azure.github.io/azure-sdk/android_design.html
+
 [Design Guidelines for .NET]: https://azure.github.io/azure-sdk/dotnet_introduction.html
+
 [Design Guidelines for Go]: https://azure.github.io/azure-sdk/golang_introduction.html
+
 [Design Guidelines for C99]: https://azure.github.io/azure-sdk/clang_design.html
+
 [Design Guidelines for C++]: https://azure.github.io/azure-sdk/cpp_introduction.html
+
 [Design Guidelines for iOS]: https://azure.github.io/azure-sdk/ios_introduction.html
+
 [Design Guidelines for Java]: https://azure.github.io/azure-sdk/java_introduction.html
+
 [Design Guidelines for TypeScript]: https://azure.github.io/azure-sdk/typescript_introduction.html
+
 [Design Guidelines for Python]: https://azure.github.io/azure-sdk/python_design.html
+
 [Design Guidelines for Rust]: https://azure.github.io/azure-sdk/rust_introduction.html
+
 [revproc]: https://azure.github.io/azure-sdk/policies_reviewprocess.html
 
 [azure-sdk Repository]: https://github.com/Azure/azure-sdk
+
 [azure-sdk-for-android Repository]: https://github.com/Azure/azure-sdk-for-android
+
 [azure-sdk-for-net Repository]: https://github.com/Azure/azure-sdk-for-net
+
 [azure-sdk-for-go Repository]: https://github.com/Azure/azure-sdk-for-go
+
 [azure-sdk-for-c Repository]: https://github.com/Azure/azure-sdk-for-c
+
 [azure-sdk-for-cpp Repository]: https://github.com/Azure/azure-sdk-for-cpp
+
 [azure-sdk-for-ios Repository]: https://github.com/Azure/azure-sdk-for-ios
+
 [azure-sdk-for-java Repository]: https://github.com/Azure/azure-sdk-for-java
+
 [azure-sdk-for-js Repository]: https://github.com/Azure/azure-sdk-for-js
+
 [azure-sdk-for-python Repository]: https://github.com/Azure/azure-sdk-for-python
+
 [azure-sdk-for-rust Repository]: https://github.com/Azure/azure-sdk-for-rust
 
 [Official Azure Documentation]: https://aka.ms/azure-sdk-docs
+
 [.NET Documentation]: https://aka.ms/net-docs
+
 [Go Documentation]: https://aka.ms/go-docs
+
 [Java Documentation]: https://aka.ms/java-docs
+
 [JavaScript Documentation]: https://aka.ms/js-docs
+
 [Python Documentation]: https://aka.ms/python-docs
+
 [C Documentation]: https://aka.ms/c-docs
+
 [C++ Documentation]: https://aka.ms/cpp-docs
 
 [.NET Packages]: https://azure.github.io/azure-sdk/releases/latest/dotnet.html
+
 [Java Packages]: https://azure.github.io/azure-sdk/releases/latest/java.html
+
 [JavaScript Packages]: https://azure.github.io/azure-sdk/releases/latest/js.html
+
 [Python Packages]: https://azure.github.io/azure-sdk/releases/latest/python.html
+
 [C Packages]: https://azure.github.io/azure-sdk/releases/latest/c.html
+
 [C++ Packages]: https://azure.github.io/azure-sdk/releases/latest/cpp.html
+
 [Android Packages]: https://azure.github.io/azure-sdk/releases/latest/android.html
+
 [iOS Packages]: https://azure.github.io/azure-sdk/releases/latest/ios.html
+
 [Go Packages]: https://azure.github.io/azure-sdk/releases/latest/go.html
+
 [Rust Packages]: https://azure.github.io/azure-sdk/releases/latest/rust.html
